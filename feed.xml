@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Daily Ten</title>
+    <link>https://z4rd0z1.github.io/daily-ten/</link>
+    <description>The ten most important news stories of the day, picked once each morning.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 01 Dec 2026 11:00:00 +0100</lastBuildDate>
+    <atom:link href="https://z4rd0z1.github.io/daily-ten/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Iran threatens US data centres across the Gulf if war resumes</title>
+      <link>https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449</link>
+      <guid isPermaLink="false">daily-ten-2026-12-01-01</guid>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0100</pubDate>
+      <category>World</category>
+      <description>&lt;p&gt;Mohsen Rezaei, secretary of Iran&amp;#x27;s Supreme National Security Council, said Tehran would strike data centres that US companies are building in the Middle East if Washington restarts military action, and warned the damage could exceed the 1929 crash. Inside Iran, a US naval blockade and sanctions have pushed the rial to record lows and brought scheduled power cuts.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; The Gulf is now both an oil chokepoint and a major hub for AI computing, so a renewed war would hit energy prices and global cloud services at the same time.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449&quot;&gt;Anadolu Agency&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic and OpenAI both move to slow down self-improving AI</title>
+      <link>https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/</link>
+      <guid isPermaLink="false">daily-ten-2026-12-01-02</guid>
+      <pubDate>Tue, 01 Dec 2026 10:59:00 +0100</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;Anthropic says new frontier models must now wait 14 days before they can be used to help build their successors, has pushed pre-training of its next model back to January, and wants a legal 60 to 90 day waiting period across the industry. OpenAI separately proposed industry-wide limits on how far AI can surpass human ability until developers can show adequate safeguards.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; The two leading labs are publicly braking at the point where AI starts improving itself, which many researchers see as the biggest risk in the field.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/&quot;&gt;Reuters&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Russia hammers Ukraine&#x27;s power grid as winter begins</title>
+      <link>https://apnews.com/article/russia-ukraine-war-energy-attacks-8cc882d6e15214e161dbd3990936a6f3</link>
+      <guid isPermaLink="false">daily-ten-2026-12-01-03</guid>
+      <pubDate>Tue, 01 Dec 2026 10:58:00 +0100</pubDate>
+      <category>War</category>
+      <description>&lt;p&gt;Overnight strikes hit energy sites in six Ukrainian regions and caused blackouts in nine, officials said on Monday, after 79 attacks on energy and fuel infrastructure in a single week. Constant air raid alerts are slowing repairs, and US-mediated peace talks have produced no breakthrough since early November.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; Most of Ukraine already lives with scheduled power cuts, and with talks stalled there is no sign of relief through the coldest months.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://apnews.com/article/russia-ukraine-war-energy-attacks-8cc882d6e15214e161dbd3990936a6f3&quot;&gt;Associated Press&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ebola deaths in DR Congo pass 6,000</title>
+      <link>https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response</link>
+      <guid isPermaLink="false">daily-ten-2026-12-01-04</guid>
+      <pubDate>Tue, 01 Dec 2026 10:57:00 +0100</pubDate>
+      <category>Health</category>
+      <description>&lt;p&gt;Government data shows at least 6,025 deaths and 12,254 confirmed infections since the outbreak was declared in mid-May, making it Congo&amp;#x27;s deadliest on record. It is driven by the rare Bundibugyo strain, which has no approved vaccine or treatment, and attacks on health workers are disrupting the response.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; It is now the second-deadliest Ebola outbreak in history, behind only West Africa in 2014 to 2016, and it is still spreading in a conflict zone.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response&quot;&gt;PBS NewsHour / AP&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Spain&#x27;s right wins power, and the far right is set to enter government</title>
+      <link>https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928</link>
+      <guid isPermaLink="false">daily-ten-2026-12-01-05</guid>
+      <pubDate>Tue, 01 Dec 2026 10:56:00 +0100</pubDate>
+      <category>Europe</category>
+      <description>&lt;p&gt;The conservative People&amp;#x27;s Party won 132 seats and the far-right Vox 52, together above the 176 needed for a majority, and the two are about to start coalition talks. Pedro Sánchez has stepped down as Socialist leader after the defeat.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; It would put the far right in Spain&amp;#x27;s national government for the first time since Franco, and it removes one of the last large centre-left governments in the EU.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928&quot;&gt;NBC News&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Estonia seals its land border with Russia</title>
+      <link>https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/</link>
+      <guid isPermaLink="false">daily-ten-2026-12-01-06</guid>
+      <pubDate>Tue, 01 Dec 2026 10:55:00 +0100</pubDate>
+      <category>Europe</category>
+      <description>&lt;p&gt;From today Estonia has closed every road and pedestrian crossing with Russia for at least six months, after blaming Russian military intelligence for an attempted arson attack on an Estonian drone maker. Moscow denies it and has warned of humanitarian consequences. Rail freight is exempt for now.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; A NATO member shutting its border marks a clear escalation in Europe&amp;#x27;s response to the wave of suspected Russian sabotage.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/&quot;&gt;Reuters&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Kim Jong Un arrives in China for his first state visit</title>
+      <link>https://www.kcra.com/article/north-korea-kim-jong-un-first-china-state-visit/74570586</link>
+      <guid isPermaLink="false">daily-ten-2026-12-01-07</guid>
+      <pubDate>Tue, 01 Dec 2026 10:54:00 +0100</pubDate>
+      <category>Asia</category>
+      <description>&lt;p&gt;North Korea&amp;#x27;s leader travelled to Beijing by private train at Xi Jinping&amp;#x27;s invitation, with talks expected today. China accounts for roughly 98 percent of North Korea&amp;#x27;s official trade.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; Beijing giving Kim its highest diplomatic welcome strengthens his hand after attempts to set up a meeting with Trump fell through.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.kcra.com/article/north-korea-kim-jong-un-first-china-state-visit/74570586&quot;&gt;KCRA / AP&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A near-record El Niño peaks as winter begins</title>
+      <link>https://wmo.int/node/38943</link>
+      <guid isPermaLink="false">daily-ten-2026-12-01-08</guid>
+      <pubDate>Tue, 01 Dec 2026 10:53:00 +0100</pubDate>
+      <category>Climate</category>
+      <description>&lt;p&gt;Meteorological winter started today with El Niño close to its peak. The World Meteorological Organization puts the chance of it lasting until at least February at nearly 100 percent, and forecasters expect it to rank among the strongest since records began in 1950. Southern California is already bracing for flash floods.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; Very strong El Niños disrupt rainfall and harvests around the world and push global temperatures to records, which feeds through to food and energy prices.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://wmo.int/node/38943&quot;&gt;World Meteorological Organization&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Canada investigates an AI-assisted hack of its export control system</title>
+      <link>https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449</link>
+      <guid isPermaLink="false">daily-ten-2026-12-01-09</guid>
+      <pubDate>Tue, 01 Dec 2026 10:52:00 +0100</pubDate>
+      <category>Technology</category>
+      <description>&lt;p&gt;Foreign Minister Anita Anand said a breach of NEXCOL, the system Canada uses to manage permits for controlled exports, appears to involve malicious actors using AI-enabled tools. Global Affairs Canada became aware of it on 25 November.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; It is another government system breached with AI help, the exact threat cyber agencies in Canada and elsewhere have been warning about this year.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449&quot;&gt;Anadolu Agency&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Trump holds Israel back from new strikes on Iran until a new government forms</title>
+      <link>https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/</link>
+      <guid isPermaLink="false">daily-ten-2026-12-01-10</guid>
+      <pubDate>Tue, 01 Dec 2026 10:51:00 +0100</pubDate>
+      <category>Middle East</category>
+      <description>&lt;p&gt;Trump says he has not authorised renewed action by caretaker prime minister Benjamin Netanyahu and wants no fresh Israeli strikes on Iran until a new government is in place. Opposition leader Gadi Eisenkot has until 6 December to form a coalition, with a possible 14-day extension.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; Both the end of the Netanyahu era and whether the Iran war restarts now hinge on the next few weeks.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/&quot;&gt;Times of Israel&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
