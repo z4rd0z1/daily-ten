@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-02",
+  "published": "2026-12-02T09:45:49+01:00",
+  "stories": [
+    {
+      "title": "Eisenkot says all Change Bloc parties have signed coalition deals to replace Netanyahu's government",
+      "summary": "Gadi Eisenkot, the opposition leader tasked with forming Israel's next government, said every party in his Change Bloc has now agreed coalition terms, after a deal with Naftali Bennett's party on Tuesday and deals with Yisrael Beiteinu and the Democrats last week. The bloc holds 48 of the Knesset's 120 seats, so it would govern as a minority and still has to win a confidence vote in parliament.",
+      "why": "If the Knesset approves the new government by Eisenkot's deadline of 6 December, or within a possible two-week extension, Benjamin Netanyahu will be replaced as prime minister.",
+      "url": "https://www.reuters.com/world/israels-eisenkot-reaches-coalition-agreement-with-centre-right-political-party-2026-12-01/",
+      "source": "Reuters",
+      "topic": "Middle East"
+    },
+    {
+      "title": "India's lower house votes to enlarge parliament and reserve a third of seats for women",
+      "summary": "India's Lok Sabha voted 363 to 166 on Tuesday, clearing the two-thirds majority required, for a bill that would raise its seats from 543 to as many as 850 and reserve a third of them for women, who now hold about 14 percent. Opposition parties say redrawing constituencies could favour the governing BJP, which Home Minister Amit Shah denies. The bill still needs approval from the upper house and the president.",
+      "why": "If it becomes law, it would be the first increase in the size of the lower house since 1973 and would redraw constituencies across the world's most populous country.",
+      "url": "https://apnews.com/article/india-parliament-reform-modi-expand-lok-sabha-053a707b12e36b66d565e14feedeecd4",
+      "source": "Associated Press",
+      "topic": "Asia"
+    },
+    {
+      "title": "US Justice Department subpoenas Nvidia in chip smuggling investigations, Bloomberg reports",
+      "summary": "Bloomberg reports that federal prosecutors have issued subpoenas to Nvidia in investigations into the alleged diversion of AI chips to China, including a case involving Super Micro Computer products and a separate one involving Singapore-based Megaspeed. According to the report, Nvidia is treated as a potential witness rather than a target, and the company says it cooperates with all government requests. Chief executive Jensen Huang spent more than ten hours on Tuesday answering questions from two House committees about his relationship with a former Megaspeed executive.",
+      "why": "Nvidia supplies most of the chips used to train advanced AI, and the cases test how US export controls on sales to China are enforced.",
+      "url": "https://www.aa.com.tr/en/world/justice-department-subpoenas-nvidia-in-criminal-investigations-into-alleged-chip-smuggling-to-china-report/4144743",
+      "source": "Anadolu Agency / Bloomberg",
+      "topic": "Technology"
+    },
+    {
+      "title": "UN Security Council still deadlocked on choosing the next secretary-general",
+      "summary": "After a tenth informal Security Council ballot, every candidate still faced opposition from at least one permanent member, and Ecuador's María Fernanda Espinosa withdrew on Tuesday. The UAE's Lana Nusseibeh had eight votes in favour and one permanent member opposed, while Costa Rica's Rebeca Grynspan had 11 in favour and two permanent members opposed. A candidate needs nine votes and no veto.",
+      "why": "António Guterres steps down at the end of December, and the UN has no established rules for who leads it if no successor is appointed in time.",
+      "url": "https://www.reuters.com/world/china/ecuadors-espinosa-quits-contest-become-next-un-chief-2026-12-01/",
+      "source": "Reuters",
+      "topic": "World"
+    },
+    {
+      "title": "Israel agrees to a pilot deployment of foreign troops in Gaza",
+      "summary": "Israel has agreed to let the International Stabilization Force begin a pilot deployment in Gaza, possibly as soon as January, and Albania, Kosovo and Morocco have signed up to take part. Nickolay Mladenov, who heads the Board of Peace overseeing the US-backed ceasefire plan, told the UN Security Council that both Israel and Hamas share blame for delays in carrying it out.",
+      "why": "Foreign troops would take on security tasks inside Gaza for the first time under the ceasefire plan, which took effect more than a year ago.",
+      "url": "https://apnews.com/article/israel-gaza-trump-palestinians-board-peace-ad677780bf755628174b988c788afc92",
+      "source": "Associated Press",
+      "topic": "Middle East"
+    },
+    {
+      "title": "UN rights office finds reasonable grounds to believe Israel committed war crimes in Lebanon",
+      "summary": "A 188-page report from the UN Human Rights Office, covering March to June 2026, says there are reasonable grounds to believe Israeli forces committed war crimes in Lebanon, some of which may amount to crimes against humanity, including the deliberate killing of rescue workers. It also cites possible war crimes by Hezbollah in attacks on northern Israel. Israel's ambassador in Geneva, Jonathan Peled, called the report 'nothing more than an Ode to Hezbollah'.",
+      "why": "The findings are not legally binding but give investigators and courts a formal UN assessment of conduct on both sides since fighting resumed in March.",
+      "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c",
+      "source": "Associated Press",
+      "topic": "Middle East"
+    },
+    {
+      "title": "Rebel alliance takes the Congolese town of Luvungi and moves towards Uvira",
+      "summary": "An alliance that includes the M23 rebels and is led by former president Joseph Kabila took Luvungi in South Kivu on Monday after an overnight battle with Congolese forces. Luvungi is about 65 kilometres from Uvira, a city on the border with Burundi that M23 briefly held last year, and civil society representatives say thousands of civilians are fleeing, some across the border.",
+      "why": "The advance moves the fighting towards Uvira and the Burundian border and is forcing thousands more people from their homes in eastern Congo.",
+      "url": "https://apnews.com/article/congo-m23-kabila-luvungi-south-kivu-738449e8ff9db1deac9edf910e26e348",
+      "source": "Associated Press",
+      "topic": "Africa"
+    }
+  ]
+}
