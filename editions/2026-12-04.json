@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-04",
+  "published": "2026-12-04T09:44:24+01:00",
+  "stories": [
+    {
+      "title": "US security agencies and eight tech companies urge a fast switch to quantum-resistant encryption",
+      "summary": "The NSA, the Cybersecurity and Infrastructure Security Agency and the Office of the National Cyber Director said on Wednesday that discoveries disclosed by American AI companies affect the security of some encryption now in use, and called for a quick move to post-quantum standards, while saying the advances are not an immediate and widespread threat. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call. On Thursday bitcoin fell about 12 percent in 24 hours to roughly $52,100, while shares in several large cybersecurity companies rose by more than 10 percent.",
+      "why": "Government agencies, critical infrastructure operators and technology suppliers are being told to replace the encryption that protects their data sooner than planned, and Cloudflare has moved its own target for finishing the switch forward by two years, to 2027.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-warning-over-174900540.html",
+      "source": "Proactive via Yahoo Finance",
+      "topic": "Technology"
+    },
+    {
+      "title": "UN weather agency says the current El Niño is the strongest since records began in 1950",
+      "summary": "The World Meteorological Organization said on Thursday that this El Niño is unprecedented in the era of modern measurements, which began in 1950, and expects it to peak in December or January with effects continuing well into 2027. 'This El Niño will hurt. It is already hurting,' WMO Secretary-General Celeste Saulo told reporters in Geneva.",
+      "why": "El Niño shifts rainfall and temperature patterns around the world, and the WMO says the risks will persist after the peak and into next year.",
+      "url": "https://www.euronews.com/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns",
+      "source": "Euronews",
+      "topic": "Climate"
+    },
+    {
+      "title": "EU ministers agree to cut visas for Russian tourists 'to the minimum'",
+      "summary": "EU interior ministers agreed on Thursday to bring non-essential travel from Russia down to the minimum, with closer scrutiny of applications and fewer short-term Schengen tourist visas. The commitment is not binding and sets no targets, leaving it to each member state to apply. EU Commissioner Magnus Brunner said Schengen visas for Russians had already fallen by a further 10 percent this year, to around 450,000.",
+      "why": "A visa from one Schengen country allows travel across the whole zone, so national cuts would limit Russians' travel to it, and the European Commission says it will soon present a revision of the EU's visa rules.",
+      "url": "https://www.euronews.com/2026/12/04/eu-vows-to-cut-russian-visas-to-the-minimum-what-does-that-actually-mean",
+      "source": "Euronews",
+      "topic": "Europe"
+    },
+    {
+      "title": "Nvidia's Jensen Huang tells US senators he believes computers containing its chips are being smuggled",
+      "summary": "Testifying to the Senate Banking Committee on Thursday, Nvidia's chief executive said he believed computers with the company's chips inside were being smuggled, a change from his earlier insistence that there was no evidence of AI chip diversion. He said he did not believe Singapore-based Megaspeed had diverted chips to China and agreed to a forensic investigation of the devices in question. The committee authorised its chairman, Tim Scott, to subpoena Commerce Secretary Howard Lutnick if he does not appear for testimony scheduled for 17 December.",
+      "why": "Congressional scrutiny of how US limits on AI chip sales to China are enforced continues, with Lutnick due to testify on 17 December and House Democrats saying they will open their own investigation from 3 January.",
+      "url": "https://www.yahoo.com/news/politics/article/jensen-huang-says-he-should-have-been-more-careful-key-takeaways-from-nvidia-ceos-bipartisan-grilling-over-affair-national-security-concerns-182938735.html",
+      "source": "Yahoo News",
+      "topic": "Technology"
+    }
+  ]
+}
