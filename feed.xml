@@ -5,8 +5,32 @@
     <link>https://z4rd0z1.github.io/daily-ten/</link>
     <description>The ten most important news stories of the day, picked once each morning.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:44:24 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:43:39 +0100</lastBuildDate>
     <atom:link href="https://z4rd0z1.github.io/daily-ten/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>US economy unexpectedly loses 6,000 jobs in November</title>
+      <link>https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html</link>
+      <guid isPermaLink="false">daily-ten-2026-12-05-01</guid>
+      <pubDate>Sat, 05 Dec 2026 09:43:39 +0100</pubDate>
+      <category>Economy</category>
+      <description>&lt;p&gt;The Labor Department said on Friday that US employers cut 6,000 jobs in November, while economists had forecast a gain of between 85,000 and 90,000. The unemployment rate ticked down to 4.0 percent and average hourly earnings rose 0.2 percent on the month. Treasury yields fell after the release, with the 10-year yield ending the day close to 5 percent.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; The Federal Reserve sets interest rates next week, and after the report traders dropped bets on a half-point rise while still expecting a quarter-point increase.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html&quot;&gt;Yahoo Finance&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tech shares fall and bitcoin drops below $50,000 after a report that OpenAI&#x27;s revenue has stalled</title>
+      <link>https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields</link>
+      <guid isPermaLink="false">daily-ten-2026-12-05-02</guid>
+      <pubDate>Sat, 05 Dec 2026 09:42:39 +0100</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;The Wall Street Journal reported on Friday, citing people familiar with the matter, that OpenAI ended November with about $50 billion in annualised revenue, roughly flat on two months earlier and nearly 20 percent below its internal target. Nvidia shares fell 7.8 percent, the Nasdaq Composite lost 2.4 percent and the S&amp;amp;P 500 1.5 percent. Bitcoin fell below $50,000 for the first time in two years, extending a fall of more than 13 percent on Thursday.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; OpenAI has about $750 billion in commitments to buy computing capacity, so its revenue bears on the outlook for the chip, cloud and data-centre companies that make up a large share of global stock markets.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields&quot;&gt;Eurasia Business News&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>UN shipping talks end without a global carbon price, delaying any levy to 2029 at the earliest</title>
+      <link>https://www.yahoo.com/news/articles/un-shipping-agency-talks-end-111142413.html</link>
+      <guid isPermaLink="false">daily-ten-2026-12-05-03</guid>
+      <pubDate>Sat, 05 Dec 2026 09:41:39 +0100</pubDate>
+      <category>Climate</category>
+      <description>&lt;p&gt;Talks at the International Maritime Organization in London ended on Friday without agreement on a mandatory carbon price for international shipping, Reuters reported. The United States and Saudi Arabia opposed the measure while the European Union and some Pacific island states backed it, and the US favours a voluntary scheme that would include liquefied natural gas. Governments had already delayed a decision last year under pressure from the United States, according to Reuters, and talks are due to resume in April 2027.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; Shipping produces nearly 3 percent of global greenhouse gas emissions, and Reuters says a carbon price on it could now apply from 2029 at the earliest, with 2030 as a possible first year of compliance.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.yahoo.com/news/articles/un-shipping-agency-talks-end-111142413.html&quot;&gt;Reuters via Yahoo News&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>US security agencies and eight tech companies urge a fast switch to quantum-resistant encryption</title>
       <link>https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-warning-over-174900540.html</link>
