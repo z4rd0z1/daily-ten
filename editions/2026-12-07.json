@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-07",
+  "published": "2026-12-07T09:44:00+01:00",
+  "stories": [
+    {
+      "title": "US F-16 downed by friendly fire near the Strait of Hormuz as two tankers are hit in the area",
+      "summary": "US Central Command says a preliminary assessment shows that an F-16 which went down near the Strait of Hormuz on Friday was wrongly targeted by another US aircraft during a confrontation with Iranian drone and missile threats, and that the pilot ejected and was rescued. Iran's Revolutionary Guards navy said an oil tanker exploded after hitting a mine on what it called an unauthorised route east of the strait, and the UK maritime agency UKMTO said another tanker was struck by an unidentified projectile 13 nautical miles east of Khor Fakkan in the UAE.",
+      "why": "Ships using the strait, a main route for the world's oil, face mines and projectiles while US forces enforce a blockade of Iranian ports, and Central Command says it also disabled an Angola-flagged tanker that tried to breach the blockade.",
+      "url": "https://www.bbc.com/news/articles/cje39dnq1lplo",
+      "source": "BBC",
+      "topic": "Middle East"
+    },
+    {
+      "title": "Israeli strike kills the head of Hamas's armed wing in Gaza City",
+      "summary": "Israel's military said it killed Nafez Sbeih, the commander of Hamas's armed wing, in a strike on a residential building in Gaza City on Sunday, and Hamas confirmed that he and three other commanders died. Palestinian health officials said six people, two of them children, were killed and 12 were injured.",
+      "why": "Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz say they ordered the strike and that Israel will keep pursuing Hamas leaders, while the US-backed plan for Gaza under the ceasefire of October 2025 remains stalled.",
+      "url": "https://www.bbc.com/news/articles/cmkgk17zkgqeo",
+      "source": "BBC",
+      "topic": "Middle East"
+    },
+    {
+      "title": "UN asks donors for $37 billion to help 148 million people in 2027",
+      "summary": "The UN and its humanitarian partners launched their appeal for 2027, seeking $37 billion to reach 148 million people in 41 countries, $4 billion more than the year before. The largest single requests are for the occupied Palestinian territory at $4.6 billion, Sudan at $3.3 billion, Syria at $2.9 billion and Ukraine at $2.7 billion.",
+      "why": "The plan sets out what aid agencies need for next year, after the UN says funding gaps and limits on access left 31 million people with severe needs without aid in 2026.",
+      "url": "https://www.aa.com.tr/en/economy/un-launches-37b-global-humanitarian-aid-appeal-for-2027/4150073",
+      "source": "Anadolu Agency",
+      "topic": "World"
+    },
+    {
+      "title": "Yemen's Houthis strike Riyadh's Al Faisaliah Tower and a Saudi power plant",
+      "summary": "The Houthis said they struck Al Faisaliah Tower in the Saudi capital on Sunday in response to Saudi air strikes on Sanaa the day before, and they also hit a power plant on Farasan Island in the Red Sea. Saudi authorities reported limited damage to the tower and no injuries in either attack.",
+      "why": "Houthi attacks inside Saudi Arabia have now reached a landmark in the capital's business district, after earlier strikes on oil facilities, airports and the headquarters of the kingdom's sovereign wealth fund.",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "source": "The Guardian",
+      "topic": "Middle East"
+    }
+  ]
+}
