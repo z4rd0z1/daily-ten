@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-08",
+  "published": "2026-12-08T09:39:30+01:00",
+  "stories": [
+    {
+      "title": "Two drivers carrying Ebola supplies are killed in DR Congo as WHO says fighting is derailing the response",
+      "summary": "WHO Director-General Tedros Adhanom Ghebreyesus said on Sunday that two men working for a company that transports WHO supplies were killed in an armed attack in Congo overnight. He said fighting in Ituri, Haut-Uele and North Kivu, where more than 95 percent of new cases are being reported, is derailing the response, and that containing the Bundibugyo strain will become nearly impossible if the violence does not stop. The outbreak has infected more than 12,000 people and killed more than 6,000, according to AP.",
+      "why": "There is no approved vaccine or treatment for the Bundibugyo strain, and WHO says the fighting is speeding up transmission in the three provinces that account for nearly all new cases.",
+      "url": "https://abcnews.com/International/wireStory/ebola-relief-supply-workers-killed-congo-armed-attack-138704388",
+      "source": "AP",
+      "topic": "Health"
+    },
+    {
+      "title": "China's trade surplus reaches $1.16 trillion in 11 months as AI demand lifts exports",
+      "summary": "Chinese customs data released on Tuesday show exports rose 30.2 percent in November from a year earlier and imports rose 41.8 percent, the fastest pace since May 2021. The surplus for January to November reached $1.16 trillion, putting the year on course to pass the record set in 2025. Semiconductor exports rose 112.1 percent in value over the 11 months but only 3.1 percent in volume, as a global memory chip shortage pushed up prices.",
+      "why": "The figures arrive before the US-China trade truce expires on 10 January and a meeting between Xi Jinping and Donald Trump expected in Miami next week, and after EU limits on Chinese hybrid car imports took effect on 1 December.",
+      "url": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368",
+      "source": "Reuters",
+      "topic": "Economy"
+    },
+    {
+      "title": "Tesla and SpaceX end merger talks after failing to agree on valuation",
+      "summary": "Tesla said in a filing on Monday that the special committees of the two Elon Musk-led companies had been unable to agree on terms, including valuation, and that talks on combining them had ended. Both companies dissolved their special committees, and SpaceX said it would focus on its stand-alone strategy. Tesla shares fell about 10 percent on Monday.",
+      "why": "The deal would have been the largest corporate merger ever, and Tesla's fall was among the moves that took the Nasdaq down 1.5 percent to its lowest close since late November.",
+      "url": "https://finance.yahoo.com/technology/articles/spacex-tesla-end-merger-talks-134330303.html",
+      "source": "Yahoo Finance",
+      "topic": "Economy"
+    }
+  ]
+}
