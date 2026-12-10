@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-10",
+  "published": "2026-12-10T09:44:29+01:00",
+  "stories": [
+    {
+      "title": "US Federal Reserve raises interest rates to 4.00-4.25 percent and signals more rises in 2027",
+      "summary": "The Federal Reserve lifted its benchmark rate by a quarter point on Wednesday in a unanimous 12-0 vote, its second increase this year after a rise in September. Chair Kevin Warsh pointed to inflation, which the Fed's preferred PCE measure puts at 3.8 percent over the past 12 months. The median projection of officials implies at least two more quarter-point rises in 2027, and President Donald Trump criticised the decision.",
+      "why": "Borrowing costs for US households, companies and the government rise again, and Fed officials now expect to keep raising rates next year rather than cut them.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "Federal Reserve",
+      "topic": "Economy"
+    },
+    {
+      "title": "Ultra-Orthodox UTJ party signs coalition deal with Eisenkot a day before Knesset vote on replacing Netanyahu",
+      "summary": "Gadi Eisenkot said on Wednesday that United Torah Judaism had signed a coalition agreement with him, bringing his bloc to as many as 54 of the Knesset's 120 seats. The Arab-majority parties Ra'am and the Joint List, which hold 19 seats between them, are expected to support his government from outside the coalition. The Knesset is due to vote on Thursday on swearing in an Eisenkot government, which needs a simple majority.",
+      "why": "If the vote passes, Benjamin Netanyahu leaves office and a government led by Eisenkot takes charge of Israel's security and foreign policy, including on Gaza and Iran.",
+      "url": "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/",
+      "source": "The Washington Post",
+      "topic": "Middle East"
+    },
+    {
+      "title": "European Commission proposes powers to impose tariffs and export controls without waiting for member states",
+      "summary": "The European Commission proposed on Wednesday a new set of trade defence powers that would let it impose tariffs, export controls and other countermeasures against countries that retaliate against the EU, without first seeking approval from member governments. It also proposed steps to diversify supply chains, starting with permanent magnets and inverters. Bloomberg reports the measures are aimed at both China and the United States.",
+      "why": "If EU governments and the European Parliament approve the plan, the world's largest trading bloc could respond to trade pressure from China or the US without a vote by its 27 members.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/eu-targets-china-and-us-with-robust-new-trade-defense-powers",
+      "source": "Bloomberg",
+      "topic": "Economy"
+    }
+  ]
+}
