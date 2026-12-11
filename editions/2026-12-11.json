@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "published": "2026-12-11T09:38:56+01:00",
+  "stories": [
+    {
+      "title": "Knesset approves Gadi Eisenkot's minority government, ending Benjamin Netanyahu's term as Israel's prime minister",
+      "summary": "Israel's parliament backed Gadi Eisenkot's government on Thursday by 58 votes to 50, with 11 abstentions, and he was sworn in straight afterwards. It is a minority government, supported by the Ra'am party, with Avigdor Lieberman as defence minister and Yair Lapid as foreign minister. Netanyahu moved to the opposition benches and said he would return to power.",
+      "why": "Israel has a new prime minister and cabinet, and Eisenkot has said he will set up an inquiry into the 7 October 2023 attacks in his first week in office.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+      "source": "Al Jazeera",
+      "topic": "Middle East"
+    },
+    {
+      "title": "Trump says the US and China will extend their trade truce beyond its 10 January expiry",
+      "summary": "President Donald Trump told reporters on Thursday that the truce with China, under which both countries scaled back tariffs and agreed not to impose new trade restrictions, will be extended past 10 January. He did not say for how long and said China would buy more US soybeans and other goods. Trump is due to meet Xi Jinping next week at the G20 summit in Florida, which would be their fourth meeting this year.",
+      "why": "If the extension is formalised, the reduced tariffs between the world's two largest economies stay in place after 10 January instead of the deal lapsing.",
+      "url": "https://www.ttnews.com/articles/trump-china-extend-truce",
+      "source": "Transport Topics / AP",
+      "topic": "Economy"
+    },
+    {
+      "title": "Met Office forecasts 2027 will very likely be the hottest year on record, at about 1.7C above pre-industrial levels",
+      "summary": "The UK Met Office expects the global average temperature in 2027 to be between 1.58C and 1.82C above the 1850-1900 average, with a central estimate of 1.70C. That would beat the current record of 1.55C, set in 2024, likely by a large margin. The agency says rising greenhouse gas levels are the main cause, with the record-strength El Niño adding a smaller, temporary boost.",
+      "why": "A year at around 1.7C would put global temperatures further above the 1.5C level named in the Paris Agreement than any year measured so far.",
+      "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
+      "source": "Met Office",
+      "topic": "Climate"
+    }
+  ]
+}
