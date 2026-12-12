@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-12",
+  "published": "2026-12-12T09:40:09+01:00",
+  "stories": [
+    {
+      "title": "Putin and Zelensky back holiday ceasefires announced with Trump, as Ukraine says Russian strikes on two buses killed 25",
+      "summary": "The Kremlin said on Friday that Vladimir Putin had proposed two ceasefires along the entire front line, from 31 December to 2 January and from 6 to 8 January for Orthodox Christmas, and that Donald Trump backed them straight away. Volodymyr Zelensky said Ukraine supports the ceasefire proposed by the US president and listed 24 to 26 December as a further period under discussion. Earlier that day, Zaporizhzhia's regional governor said Russian strikes on a minibus and a city bus killed 25 people, and Ukraine blamed Russia for a car bombing in Kyiv that killed four people, among them a brigadier general.",
+      "why": "If the truces are observed, fighting along the whole front line pauses for two periods around the holidays, and Trump says the two countries have also agreed to exchange 3,404 prisoners of war, which the Kremlin says is tentatively planned for 15 and 16 December.",
+      "url": "https://www.arabnews.com/world/russian-strikes-on-ukraine-buses-kill-25-as-putin-agrees-to-holiday-truce-3016082",
+      "source": "Arab News / AP",
+      "topic": "War"
+    },
+    {
+      "title": "Wall Street falls about 3 percent after Nvidia warns that its data-centre partners are struggling to secure financing",
+      "summary": "The Dow Jones Industrial Average fell 3.13 percent on Thursday, while the S&P 500 lost 2.91 percent and the Nasdaq Composite 3.03 percent, after Nvidia said in a delayed regulatory filing that partners building data centres were having trouble securing financing, land and power. Nvidia shares fell about 5.5 percent, and Nvidia-backed Nscale said it was pausing work on a data centre in West Virginia while it looks for funding. The filings also showed that Nvidia has cut chief executive Jensen Huang's salary to $1 a year.",
+      "why": "Shares around the world fell with Wall Street, with MSCI's global index down 2.3 percent, and suppliers to data centres such as Caterpillar, down 7.8 percent, were among the hardest hit.",
+      "url": "https://www.devdiscourse.com/article/international/4019716-global-markets-stocks-sell-off-with-ai-shares-bonds-get-safe-haven-bid",
+      "source": "Devdiscourse / Reuters",
+      "topic": "Economy"
+    },
+    {
+      "title": "US Senate passes a stopgap funding bill before the shutdown deadline and sends it to Trump",
+      "summary": "The Senate on Friday approved a bill already passed by the House that funds most federal agencies until 19 March and gives full-year funding to Veterans Affairs, military construction and the legislative branch. Trump has indicated he will sign it. The bill leaves out the annual defence bill, which has stalled over Democratic demands to restrict money for offensive operations in the Iran war.",
+      "why": "Once signed, the bill keeps most of the federal government open until 19 March, when its funding runs out again after Democrats take control of both chambers of Congress in January.",
+      "url": "https://www.yahoo.com/news/politics/articles/senate-passes-stopgap-bill-keep-020809127.html",
+      "source": "Yahoo News / AP",
+      "topic": "World"
+    }
+  ]
+}
