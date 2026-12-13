@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-13",
+  "published": "2026-12-13T09:40:03+01:00",
+  "stories": [
+    {
+      "title": "Blasts at a Serbian explosives factory near Belgrade kill at least 11 people and injure more than 1,770",
+      "summary": "A chain of explosions flattened the Prva Iskra plant in Baric, about 29 kilometres from Belgrade, early on Saturday, and authorities evacuated the town of around 6,000 people for fear of further blasts. Serbia's Health Ministry says 41 children are among the injured, and the country's seismological survey recorded more than ten detonations within 15 minutes. The factory's general manager said the first blast appears to have happened where large amounts of explosives were stored, and Defence Minister Bratislav Gasic said investigators are not ruling out any cause, including sabotage.",
+      "why": "Serbia has declared three days of national mourning from Sunday, organised crime prosecutors are leading the investigation with police and the army, and officials say drinking water in the area has been contaminated.",
+      "url": "https://www.post-gazette.com/nation-world/serbia-explosives-factory-YZ4LVTL5NLMBWUW6OD7JGCGAMQ/",
+      "source": "Pittsburgh Post-Gazette / AP",
+      "topic": "Europe"
+    },
+    {
+      "title": "Iran says ships that call at Israeli ports will be barred from the Strait of Hormuz for two years from 1 January",
+      "summary": "Iran's Persian Gulf Strait Authority, a body Tehran set up this year, said on Friday that vessels stopping at Israeli ports from 1 January 2027 will not be allowed through the Strait of Hormuz for 24 months. Ships with Israeli ownership, charter, origin or destination were already barred, and the authority did not say how it would identify vessels or enforce the new rule. It comes on top of a list of 273 ships Iran already treats as non-compliant, with traffic through the strait running about 80 percent below pre-war levels, according to UK Maritime Trade Operations figures.",
+      "why": "From 1 January, shipping lines of any nationality that serve Israeli ports risk being shut out of the strait for two years, widening a ban that until now covered only vessels with Israeli links.",
+      "url": "https://maritime-executive.com/article/iran-escalates-hormuz-threat-to-include-ships-calling-at-israeli-ports",
+      "source": "The Maritime Executive",
+      "topic": "Middle East"
+    }
+  ]
+}
