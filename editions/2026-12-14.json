@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-14",
+  "published": "2026-12-14T09:41:37+01:00",
+  "stories": [
+    {
+      "title": "Earthquake in China's Gansu province kills at least 61 people",
+      "summary": "An earthquake struck Huining county in Gansu, north-west China, at 5:13 am local time on Monday at a depth of about 10 kilometres, collapsing homes and other buildings in a rural, hilly area. Chinese state media said at least 61 people were killed, two of them in the neighbouring region of Ningxia, and gave an earlier count of 88 injured. China's earthquake agency measured the quake at magnitude 5.8, while the US Geological Survey put it at 5.4.",
+      "why": "A national rescue team of more than 900 people is searching collapsed buildings in snow and sub-zero temperatures, and China's emergency management agency is sending tents, stoves and winter coats to Gansu and Ningxia.",
+      "url": "https://m.thewire.in/article/environment/61-die-in-earthquake-in-chinas-gansu-province",
+      "source": "The Wire / AP",
+      "topic": "Asia"
+    },
+    {
+      "title": "Iran says it attacked a Kuwaiti air base used by the US military, its first known strike on Kuwait in weeks",
+      "summary": "Iran's Revolutionary Guards said through the state news agency IRNA that early on Monday they targeted a centre at Kuwait's Ali Al Salem air base that they say guides US drones, and that they were responding to a US air strike late on Sunday on a telecommunications tower on Hengam Island in the Strait of Hormuz. Kuwait's military said only that it was responding to a hostile drone attack, and its Foreign Ministry called the attack a violation of its sovereignty and a dangerous escalation. Iran has often targeted US military assets in Gulf states since the US-Israeli war against Iran began in February, according to AP.",
+      "why": "Donald Trump said on Sunday he might veto the $1.15 trillion defence bill if it includes a House Democratic amendment barring military force against Iran without approval from Congress, saying the US \"may go offensive and just finish it all up\", while AP reports regional efforts to end the war have made no progress.",
+      "url": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
+      "source": "ABC News / AP",
+      "topic": "Middle East"
+    },
+    {
+      "title": "Canada and India conclude a free trade deal cutting or removing tariffs on more than 95 percent of their trade",
+      "summary": "Prime Ministers Mark Carney and Narendra Modi announced in Ottawa on Saturday that talks on a comprehensive trade agreement had concluded, with formal signing planned for next year according to their joint statement. The two governments also concluded 12 agreements, including on energy, defence and security, among them rules for sharing classified information and a joint task force on organised crime, drug trafficking and cyber threats. Relations broke down in 2023 after then Prime Minister Justin Trudeau cited credible allegations linking Indian government agents to the killing of Sikh separatist Hardeep Singh Nijjar in Canada, allegations India rejected.",
+      "why": "Once signed, the agreement lowers trade barriers between India and a G7 economy, and the two governments aim to more than double two-way trade in goods and services to $49 billion by 2030.",
+      "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/",
+      "source": "CBS News / AP",
+      "topic": "Economy"
+    },
+    {
+      "title": "Belgium's government falls as King Philippe accepts Prime Minister Bart De Wever's resignation over the budget",
+      "summary": "De Wever handed in his government's resignation on Saturday after his five-party coalition failed to agree a budget for 2027, and the king accepted it and asked the government to stay on in a caretaker role. The coalition was trying to find 10 billion euros in savings by 2029, and proposals including healthcare cuts and a rise in VAT were opposed by trade unions and by the left-wing Vooruit party within the coalition. It was De Wever's second offer to resign over the budget, after the king turned down the first in November.",
+      "why": "Belgium, whose debt the European Commission expects to reach 110 percent of GDP this year, is now run by a caretaker government limited to day-to-day business with no 2027 budget agreed, and it is not yet clear whether a new coalition will be formed or an election called.",
+      "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428",
+      "source": "ABC News (Australia) / AP",
+      "topic": "Europe"
+    }
+  ]
+}
