@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-15",
+  "published": "2026-12-15T09:48:08+01:00",
+  "stories": [
+    {
+      "title": "Iran says its armed forces have been ordered to break the US naval blockade and will strike ships that come too close",
+      "summary": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, told state TV in an interview broadcast on Monday that the armed forces' General Staff had issued a first order to break the blockade, with further phases to follow. He said Iran would strike US naval vessels that come closer than \"a certain distance\" to control Iranian ships, without saying what that distance is. Iran's navy also said five tankers had caught fire in the eastern Strait of Hormuz since early Monday after hitting mines, a day after US Central Command rejected a similar claim as false and said the main shipping lanes were clear of mines.",
+      "why": "Iran says it will reopen the strait, a main route for the world's oil, only when Washington halts hostilities, lifts the blockade and waives sanctions, and the UK maritime agency UKMTO put traffic there last week at about 80 percent below pre-war levels.",
+      "url": "https://kfgo.com/2026/12/14/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/",
+      "source": "KFGO / Reuters",
+      "topic": "Middle East"
+    },
+    {
+      "title": "Russia and Ukraine confirm three holiday ceasefires, now including 24 to 26 December and a halt to missile and drone strikes",
+      "summary": "Russia's Defence Ministry said on Monday that Vladimir Putin had ordered 48-hour pauses from 24 to 26 December, 31 December to 2 January and 6 to 8 January, with artillery, air, missile and drone strikes across Ukraine to stop completely, and warned that its forces would respond if Ukraine did not do the same. Volodymyr Zelensky said hours later that an agreement had been reached for all three periods and that the military details should be settled in the coming days. Putin told the G20 summit in Florida by video that Moscow is open to a peaceful settlement but that Ukraine's government must first \"confirm its legitimacy\", while European leaders at the meeting called on him to accept a lasting ceasefire.",
+      "why": "The first pause is due to start at 00:01 Moscow time on 24 December, and Donald Trump has also announced a prisoner exchange of 1,702 people from each side.",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays",
+      "source": "Free Malaysia Today / AFP",
+      "topic": "War"
+    },
+    {
+      "title": "Trump and Modi sign a US-India trade deal at the G20, with the final text and US tariff rate still to be completed",
+      "summary": "The two leaders signed the deal in Doral, Florida, on Monday, and a joint statement said talks had reached a \"substantial conclusion\". The US says India will remove or cut tariffs on all US industrial goods and many food and farm products, while India says it intends to buy $500 billion of US goods over five years, including energy, aircraft and data-centre equipment. Trump signed a similar document the same day with Vietnam's President To Lam, under which Trump says Vietnam will remove tariffs on almost all US exports.",
+      "why": "Two-way US-India trade was $239.8 billion in 2025, and the deal takes effect only once both countries sign the final text and finish their legal procedures, with US tariff rates for India and Vietnam not expected to be final until early 2027.",
+      "url": "https://www.spokesman.com/stories/2026/dec/14/trump-signs-trade-deal-with-india-says-it-is-worth/",
+      "source": "The Spokesman-Review / Reuters",
+      "topic": "Economy"
+    },
+    {
+      "title": "EU ministers agree a 22nd package of Russia sanctions and extend economic sanctions by three years instead of six months",
+      "summary": "EU foreign ministers reached a political agreement in Brussels on Monday on measures covering Russia's energy and banking sectors, cryptocurrency and sport, EU foreign policy chief Kaja Kallas said. The package adds more ships from what the EU calls Russia's shadow fleet to its sanctions list and bars Russians who fought against Ukraine from getting visas. Estonia's Foreign Ministry said the EU's existing sanctions on sectors of the Russian economy will be extended by 36 months, to the end of 2029.",
+      "why": "The package takes effect only once it is formally adopted and published, which is expected on Thursday, and the longer term replaces a system in which all member states had to agree every six months to keep the economic sanctions in force.",
+      "url": "https://www.vm.ee/en/news/tsahkna-brussels-latest-sanctions-package-response-russias-aggression-against-ukraine-and-its",
+      "source": "Estonian Foreign Ministry",
+      "topic": "Europe"
+    },
+    {
+      "title": "China's investment falls 8.9 percent in the first 11 months as factory output slows and retail sales barely grow",
+      "summary": "Figures from China's National Bureau of Statistics on Tuesday showed fixed-asset investment, which covers spending on things such as factories, infrastructure and property, down 8.9 percent from January to November, compared with an 8.1 percent fall over the first ten months. Industrial output grew 4.6 percent in November from a year earlier, below the 5 percent economists polled by Reuters had expected. Retail sales rose 0.5 percent, against a forecast of 0.7 percent.",
+      "why": "China is the world's second-largest economy, and lower investment and slower factory growth there affect demand for raw materials and goods from other countries.",
+      "url": "https://kelo.com/2026/12/14/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly/",
+      "source": "KELO / Reuters",
+      "topic": "Economy"
+    },
+    {
+      "title": "UK says Russia's FSB carried out a cyberattack on its energy sector in June and sanctions the unit it blames",
+      "summary": "Prime Minister Andy Burnham said on Monday that Britain, working with Poland, had concluded that the FSB's Centre 16 was almost certainly behind the attack, which the government calls the first known offensive cyberattack on the UK by the Russian state. The government said the impact was limited and never threatened energy supply, and gave no details of the target beyond calling it small in scale. Kremlin spokesman Dmitry Peskov called the allegations \"absolutely groundless\".",
+      "why": "The UK has placed Centre 16 under sanctions and briefed energy company chiefs on protective steps, and it says the same unit was behind a December 2025 operation against Poland's power grid that could have cut electricity to 500,000 people.",
+      "url": "https://abcnews.com/Technology/wireStory/british-leader-russia-cyberattack-uk-energy-sector-june-138898600",
+      "source": "ABC News / AP",
+      "topic": "Europe"
+    }
+  ]
+}
