@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-18",
+  "published": "2026-12-18T09:40:31+01:00",
+  "stories": [
+    {
+      "title": "ECB raises its deposit rate to 2.75 percent and now expects inflation to stay above target until 2029",
+      "summary": "The European Central Bank raised its deposit rate by a quarter of a percentage point on Thursday, its third increase this year. It lifted its inflation forecast for next year to 3.1 percent from 2.5 percent and now sees inflation returning to its 2 percent target in 2029 rather than late 2027. The Bank of England kept its main rate at 4 percent on the same day, with five policymakers voting to hold and four for a rise.",
+      "why": "Borrowing costs go up across the euro area, and four people at the meeting told Reuters that most policymakers see room for another rise in March if the forecasts hold, at the first meeting chaired by Pablo Hernández de Cos.",
+      "url": "https://live.euronext.com/en/financial-news/ecb-raises-rates-and-opens-door-further-hike-inflation-rises",
+      "source": "Euronext / Reuters",
+      "topic": "Economy"
+    },
+    {
+      "title": "S&P 500 rises 3.2 percent and Nasdaq 4.1 percent as chip stocks have their best two days since 2002",
+      "summary": "The S&P 500 closed 3.19 percent higher at 7,196.60 on Thursday, the Nasdaq rose 4.14 percent and the Dow 2.21 percent, Reuters reported. Nvidia shares gained 11.9 percent, and the Philadelphia semiconductor index rose 8.7 percent, taking its two-day gain to 15.2 percent. Nvidia had fallen about 50 percent from its October record before this week, and analysts told Reuters the move was a rebound after that sell-off.",
+      "why": "As of Wednesday, traders were pricing a more than 80 percent chance of a US interest rate rise in January, according to CME data cited by Reuters, and Micron shares fell about 5 percent after hours following its quarterly results.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/nasdaq-leaps-more-than-4-as-tech-powers-rally",
+      "source": "Free Malaysia Today / Reuters",
+      "topic": "Economy"
+    },
+    {
+      "title": "Bank of Japan raises its interest rate to 1.5 percent, the highest since 1995",
+      "summary": "The Bank of Japan raised its policy rate by a quarter of a percentage point on Friday, its third increase this year, in a 7 to 2 vote. Board members Toichiro Asada and Ayano Sato voted to leave the rate unchanged. Japan's national consumer prices rose 2.5 percent in November from a year earlier, up from 2.3 percent in October.",
+      "why": "Borrowing costs rise for Japanese households and companies, and it is the first year since 1989 in which the bank has raised rates three times.",
+      "url": "https://www.tradingpedia.com/2026/12/18/gbp-slides-versus-jpy-as-bank-of-japan-lifts-rates-to-1-5/",
+      "source": "Tradingpedia",
+      "topic": "Economy"
+    },
+    {
+      "title": "Four US states sue nine AI developers, including OpenAI, Google and DeepSeek, to require independent safety checks",
+      "summary": "The attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico filed the suit on Wednesday in federal court in Rhode Island against OpenAI, Meta, Anthropic, Google, SpaceX, DeepSeek, Alibaba, Moonshot and Zhipu. They ask for a preliminary injunction that would pause the development and release of advanced models until an independent monitor approves them, require safety incidents and near misses to be reported publicly, and require at least 10 percent of computing power to go to safety research. The states say they are not seeking financial penalties.",
+      "why": "If a judge grants the injunction, the named companies would need outside approval before releasing new high-risk AI models, and no court has yet ruled on the request.",
+      "url": "https://abc7news.com/story/ai-companies-sued-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/20168642/",
+      "source": "ABC7 / AP",
+      "topic": "AI"
+    }
+  ]
+}
