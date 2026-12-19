@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-19",
+  "published": "2026-12-19T09:40:09+01:00",
+  "stories": [
+    {
+      "title": "At least eight oil tankers are hit in one day, the most since the war with Iran began, as Brent heads for a weekly rise of over 6 percent",
+      "summary": "Iran hit at least eight oil tankers on Thursday, six of them carrying crude, the highest number in a single day since the war began in February, maritime security sources told Reuters. Iran's Tasnim news agency said the Revolutionary Guards would target any vessel within range of their weapons without restriction. Brent crude traded at $89.93 a barrel on Friday afternoon and was on course for a weekly gain of more than 6 percent, after touching a four-month low of $82.61 earlier in the week.",
+      "why": "Reuters reports that China and India are delaying the signing of next year's crude supply contracts, while JPMorgan says the region's crude exports are still running at 110 percent of pre-war levels.",
+      "url": "https://lufkindailynews.com/news_reuters/business/oil-set-for-weekly-gain-on-middle-east-tanker-attacks/article_45ec7c55-7dbf-5e1a-89c8-97c9ae562b0f.html",
+      "source": "Lufkin Daily News / Reuters",
+      "topic": "Middle East"
+    },
+    {
+      "title": "EU fines TikTok a record €1.91 billion, saying its design is addictive, and orders changes to the app",
+      "summary": "The European Commission fined TikTok €1.91 billion on Thursday under the Digital Services Act, the largest penalty under that law so far. The Commission said features such as infinite scrolling, autoplay and personalised feeds lead to compulsive use, and ordered TikTok to interrupt infinite scrolling, offer more effective screen-time breaks and stop minors from using the app at night. TikTok says it strongly disagrees with the decision and will appeal to the EU courts.",
+      "why": "TikTok has three months to pay and until the end of May 2027 to submit a plan for the changes, which would apply to its roughly 189 million users in the EU.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
+      "source": "Al Jazeera",
+      "topic": "Technology"
+    }
+  ]
+}
