@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-20",
+  "published": "2026-12-20T09:44:55+01:00",
+  "stories": [
+    {
+      "title": "Romania's president says Russian drones launched from Crimea hit three merchant ships off its coast, leaving one captain missing",
+      "summary": "Drones struck three merchant ships near the Romanian port of Sulina on Friday, setting a Panama-flagged oil and chemical tanker on fire about 13 kilometres from the town, Romanian emergency officials said. The tanker's captain is missing and the rest of its 14 crew were rescued. On Saturday President Nicusor Dan said there was no doubt the drones were launched by Russian forces from occupied Crimea, and Romania's foreign ministry called the attacks an irresponsible escalation.",
+      "why": "Drones have now hit more than a dozen merchant ships off Romania and Bulgaria since October, on a shipping route that serves Danube ports in Romania and Ukraine.",
+      "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+      "source": "Euronews",
+      "topic": "Europe"
+    },
+    {
+      "title": "UN Security Council moves to name a caretaker secretary-general after failing to choose Guterres's successor",
+      "summary": "After 11 votes since July failed to produce a candidate backed by all five permanent members, the Security Council decided on Friday to appoint an interim chief when António Guterres's term ends on 31 December, diplomats told AP and Reuters. Catherine Pollard of Guyana, the UN's under-secretary-general for management, has been put forward for an initial two months that could be extended. Council members are due to meet again on Monday.",
+      "why": "AP says this is the first time since 1961 that the council has failed to pick a secretary-general, and a caretaker would not be expected to make appointments or launch diplomatic initiatives.",
+      "url": "https://www.lanacion.com.ar/usa/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader-nid18122026/",
+      "source": "La Nación / AP",
+      "topic": "World"
+    },
+    {
+      "title": "UN Security Council sets the terms for the withdrawal of its peacekeeping force from southern Lebanon in 2027",
+      "summary": "The council adopted a French-drafted resolution on Friday with 13 votes in favour and Russia and China abstaining. UNIFIL, which has about 7,500 personnel from 45 countries, will keep limited duties while it withdraws during 2027, including clearing mines and unexploded weapons, helping Lebanon's navy and keeping lines of communication open between the Lebanese and Israeli militaries. Lebanese Prime Minister Nawaf Salam welcomed the resolution but said it did not achieve everything Lebanon had hoped for.",
+      "why": "The force, deployed in southern Lebanon since 1978, sees its mandate expire at the end of this year under a 2025 resolution, and Salam says the council will decide on any future international support by the end of March.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
+      "source": "Al Jazeera",
+      "topic": "Middle East"
+    }
+  ]
+}
