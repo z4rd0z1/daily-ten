@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-21",
+  "published": "2026-12-21T09:39:44+01:00",
+  "stories": [
+    {
+      "title": "US Senate passes three bills to tighten AI chip exports to China, with a House vote expected on Monday",
+      "summary": "The Senate approved the package without objection in an overnight session early on Sunday, after senators took the measures out of a stalled defence bill. The Chip Security Act would require exported chips to carry location checks to detect diversion, the AI Overwatch Act would give Congress more say over sales of advanced chips to China and other countries of concern, and the MATCH Act would extend US controls to foreign makers of chipmaking equipment that keep selling key tools to China. The vote follows congressional hearings this month into how advanced Nvidia chips reached China despite US restrictions.",
+      "why": "If the House also approves it, the package goes to President Trump to sign, and its MATCH Act would add limits on China sales by foreign equipment makers such as the Netherlands' ASML, a measure Dutch Prime Minister Rob Jetten has called disproportionate.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+      "source": "Al Jazeera / AP / Reuters",
+      "topic": "Technology"
+    },
+    {
+      "title": "OpenAI says an unreleased AI model has proved the rank part of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem",
+      "summary": "OpenAI added a main manuscript of about 900 pages, three companion papers and Lean code, which lets a computer check each logical step, to its public maths repository on 19 December. The paper states that for every elliptic curve over the rational numbers, the rank equals the order of vanishing of the curve's L-function at 1, but it leaves the conjecture's formula for the leading coefficient open. OpenAI describes the manuscripts as raw research data and has not said that anyone outside the company has checked them.",
+      "why": "The conjecture is one of the seven Millennium Prize Problems, each carrying a $1 million award, and the Clay Mathematics Institute's rules require a solution to be published and to keep general acceptance for two years before a prize can be considered.",
+      "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+      "source": "The Next Web",
+      "topic": "AI"
+    }
+  ]
+}
