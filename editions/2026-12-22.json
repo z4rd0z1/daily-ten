@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-22",
+  "published": "2026-12-22T09:40:23+01:00",
+  "stories": [
+    {
+      "title": "US House passes the AI chip export package 331 to 0, sending it to President Trump to sign",
+      "summary": "The House approved the Export Controls Modernization Act unanimously on Monday afternoon, a day after the Senate passed it without objection. The bill sorts AI chips into two tiers using performance limits set by Congress: a restricted tier that would include Nvidia's advanced Blackwell chips and a covered tier that includes its older H200 chips. Congress moved the measures quickly after investigations this month involving Nvidia chips that reached China despite US restrictions.",
+      "why": "Once signed, the law would raise the maximum civil fine for export violations from $300,000 to $1.2 million and would allow Washington to extend its controls to some foreign-made chipmaking equipment, including from the Netherlands' ASML and Japan's Tokyo Electron, if allied governments do not match US rules.",
+      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+      "source": "ABC News",
+      "topic": "Technology"
+    },
+    {
+      "title": "Ukraine says new strikes have halted all transport across the bridge linking Russia to Crimea",
+      "summary": "Ukraine's General Staff said its forces struck the Kerch Bridge on Sunday with more than 20 hits on its railway section, damaging an arch, a support pillar, a structural joint and the tracks. Sergei Aksyonov, the Moscow-installed head of Crimea, said about 200 drones were launched, and Russia's transport ministry said train traffic had been temporarily suspended while specialists inspected the structure. No casualties were immediately reported.",
+      "why": "The bridge carries road and rail traffic between Russia and Crimea, part of its road section was brought down in a strike on 17 November, and Sunday's attack came four days before a holiday truce is due to take effect.",
+      "url": "https://qz.com/ukraine-says-strikes-halt-transport-crimean-bridge-122026",
+      "source": "Quartz / Reuters",
+      "topic": "War"
+    }
+  ]
+}
