@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-23",
+  "published": "2026-12-23T09:38:56+01:00",
+  "stories": [
+    {
+      "title": "Iran says it fired missiles at a US air defence system in Kuwait, a day after a strike in Iraq killed three Iranians",
+      "summary": "Iran's Revolutionary Guards said on Tuesday they had fired surface-to-surface missiles at a US Patriot air defence system at Kuwait's Ali Al Salem air base, describing it as a response to a US violation of Iranian airspace near Jask. Kuwait said its air defences were intercepting missiles and drones, reported no damage or casualties and did not confirm that the Patriot system was hit. On Monday a strike on a vehicle in Iraq's Dhi Qar province killed four people, three of them Iranian, and a senior US official told Axios the United States had carried it out, while US Central Command declined to comment.",
+      "why": "Brent crude rose 3.6 percent to settle at $93.90 a barrel on Tuesday, about 13 percent higher over five days, Bloomberg reported, as Iran's navy said two more tankers had caught fire after hitting mines east of the Strait of Hormuz.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+      "source": "Al Jazeera",
+      "topic": "Middle East"
+    },
+    {
+      "title": "UN weather agency says the exceptional El Niño will peak around January and expects 2027 to be warmer than 2026",
+      "summary": "The World Meteorological Organization said on Tuesday that El Niño is likely to reach its maximum around January, with sea temperatures in the central Pacific forecast at about 3.7°C above average, and to stay very strong through March before gradually weakening. WMO Secretary-General Celeste Saulo called it an exceptional event and said 2026 will be one of the warmest years on record, with 2027 expected to be warmer still.",
+      "why": "The WMO forecasts drier than normal conditions in southern Africa, Southeast Asia and the Amazon and wetter conditions with flood risk in East Africa, and the Pan American Health Organization warned the same day that disease, food insecurity and disruption to health services could increase across the Americas in early 2027.",
+      "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027",
+      "source": "World Meteorological Organization",
+      "topic": "Climate"
+    },
+    {
+      "title": "UN-backed experts project famine in three areas of South Sudan by the end of March",
+      "summary": "The IPC Famine Review Committee found that famine is likely by the end of March 2027 in Nyirol, Uror and Akobo West counties in Jonglei state, with a risk of famine in Akobo East, the UN's food, children's and food aid agencies said on Monday. The agencies say conflict has forced families from their homes and cut them off from aid, and that an El Niño-linked dry spell left rainfall up to 60 percent below average in the east and southeast.",
+      "why": "The agencies say a record 8.7 million people, more than half of South Sudan's population, are projected to face crisis-level hunger or worse by July 2027, nearly one million more than this year.",
+      "url": "https://www.unicef.org/press-releases/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+      "source": "UNICEF",
+      "topic": "World"
+    },
+    {
+      "title": "SpaceX catches both stages of Starship after one flight, the first full recovery of an orbital rocket",
+      "summary": "Starship's 16th flight lifted off from Starbase, Texas, on Monday, and the launch tower's arms caught the Super Heavy booster about six and a half minutes later. The upper stage released 24 Starlink satellites, circled Earth 14 times and was caught by the tower on Tuesday, about 22 and a half hours after launch. SpaceX says it is the first time an orbital rocket has been recovered in its entirety.",
+      "why": "SpaceX says both stages are in good condition and will fly again, although it has never reflown a Starship upper stage, and it plans its first ship-to-ship fuel transfer in 2027, a step needed before a Moon-bound Starship can be refuelled in Earth orbit.",
+      "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+      "source": "Spaceflight Now",
+      "topic": "Science"
+    }
+  ]
+}
