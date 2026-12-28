@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-28",
+  "published": "2026-12-28T09:42:08+01:00",
+  "stories": [
+    {
+      "title": "US strikes a military facility and naval shipyard in Havana, Trump says",
+      "summary": "President Trump said on Truth Social early on Monday that US forces had carried out a \"precision strike\" that destroyed a military facility and naval shipyard at the Port of Havana, which he said Cuba used to build and test aerial and amphibious attack drones. Defence Secretary Pete Hegseth said US F-35 jets carried out the strike, and an AFP reporter in Havana heard six explosions. No casualty figures have been given, and the Cuban government had not commented publicly by Monday morning, Euronews reported.",
+      "why": "Trump said a \"much more powerful and severe attack\" would follow if Cuba made any offensive move against the US, while Republican Senator Mike Lee asked why no authorisation from Congress was sought and Democratic Representative Pramila Jayapal said she would put forward a War Powers Resolution.",
+      "url": "https://www.sbs.com.au/news/article/unites-states-launches-attack-on-cuba-trump-says/eouos9jun",
+      "source": "SBS News / Reuters",
+      "topic": "World"
+    },
+    {
+      "title": "Iran says three more tankers hit mines near the Strait of Hormuz, as a maritime monitor counts 16 ships struck this month",
+      "summary": "Iran's army said three tankers struck sea mines and caught fire east of the strait between Sunday evening and early Monday, saying they had entered a restricted area with their navigation and identification systems switched off; it did not name the ships, Anadolu reported. Separately, the UK Maritime Trade Operations centre said a tanker was hit by an unidentified projectile about 18 nautical miles north-east of Khasab, Oman, on Sunday, with all crew safe. The Joint Maritime Information Center said in a 27 December advisory that 16 vessels had been struck in the Strait of Hormuz since 1 December and 251 incidents recorded in the region since 1 March.",
+      "why": "The centre kept its threat level at \"severe\" and said further attacks on tankers were highly likely, and the International Maritime Organization says two seafarers were killed when the tanker Al Tarf was struck off Oman on 24 December.",
+      "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724",
+      "source": "Gulf News / Anadolu",
+      "topic": "Middle East"
+    },
+    {
+      "title": "Sudan declares Ethiopia an \"aggressor state\" and recalls its ambassador over a cross-border attack",
+      "summary": "Sudan's Security and Defence Council, chaired by army chief Abdel Fattah al-Burhan, made the declaration on Sunday after an attack on Friday in Gedaref state that Foreign Minister Mohieddin Salim said involved weapons, aircraft and drones launched from Ethiopian territory by the paramilitary Rapid Support Forces (RSF), Radio Tamazuj reported. Defence Minister Hassan Daoud Kabroun said Ethiopian aircraft took part in the attack, according to Anadolu. Ethiopia's foreign ministry denied that the RSF operates from its territory and called for a ceasefire.",
+      "why": "Sudan has closed the Gallabat-Metema border crossing, filed complaints with the UN Security Council and the African Union's Peace and Security Council, and says it is examining whether Addis Ababa should keep hosting the African Union, while the fighting has displaced more than 6,000 people, according to the UN migration agency.",
+      "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict",
+      "source": "Radio Tamazuj",
+      "topic": "Africa"
+    },
+    {
+      "title": "Student-backed candidate Radomir Saičić wins Serbia's presidential election, according to a monitor's projection",
+      "summary": "The election watchdog CRTA projected that Saičić, a 65-year-old chemistry professor backed by the student-led movement, won 83.7 percent of Sunday's vote, ahead of the Socialist Party's Ivica Dačić on 9.2 percent and businessman Bogoljub Karić on 4.1 percent. Turnout was 33.2 percent, the lowest for a Serbian presidential election since multi-party voting began in 1990, after the Serbian Progressive Party of former president Aleksandar Vučić boycotted the vote, saying its members face political persecution. Official results from the electoral commission are still to come.",
+      "why": "Saičić succeeds Vučić as head of state and commander of the army, two months after the student movement won the parliamentary election and ended 14 years of Progressive Party rule, and its nominee for prime minister, former central bank governor Dejan Šoškić, is due to be voted into office next month.",
+      "url": "https://www.intellinews.com/serbias-student-backed-candidate-wins-presidential-election/",
+      "source": "IntelliNews",
+      "topic": "Europe"
+    }
+  ]
+}
