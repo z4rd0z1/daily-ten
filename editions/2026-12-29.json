@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-29",
+  "published": "2026-12-29T09:41:19+01:00",
+  "stories": [
+    {
+      "title": "Cuba cuts diplomatic ties with the US after the Havana strike, as the UN Security Council prepares to meet",
+      "summary": "Foreign Minister Bruno Rodríguez said on Monday that Cuba was severing diplomatic relations with the United States and would set a deadline for US diplomatic staff to leave, hours after US F-35 jets struck a military facility and naval shipyard in Havana. President Miguel Díaz-Canel called the strike an illegal attack and said it injured one person and caused a brief fire, while President Trump said the military objective had been achieved and warned that any retaliation would be met with an overwhelming attack. UN Secretary-General António Guterres said the strike violated international law and urged the parties to refrain from further military action.",
+      "why": "The Security Council holds an emergency open briefing at 10:00 New York time on Tuesday (16:00 in Zurich) at the request of Cuba, Russia and China, and in Washington Senate Democratic leader Chuck Schumer and House Democrats say they will put forward War Powers Resolutions.",
+      "url": "https://english.aawsat.com/world/5357980-un-security-council-hold-emergency-meeting-cuba",
+      "source": "Asharq Al-Awsat",
+      "topic": "World"
+    },
+    {
+      "title": "Putin tells Finland's president the missile shot down over Finland was Russian and blames a technical malfunction",
+      "summary": "Finland's presidential office said Vladimir Putin called President Alexander Stubb on Monday and said the Kh-101 cruise missile that Finnish F/A-18 jets shot down on 23 December had entered Finnish airspace because of a technical malfunction, and Stubb said Putin apologised. Putin told reporters that Russia understood \"our responsibility and the seriousness of this incident\" and confirmed that a Russian An-124 transport plane had crossed into Finnish airspace on 25 December. Stubb said Finland already knew where and when the missile was launched and its flight path, and that Russian forces had tried and failed to shoot it down over Lake Ladoga.",
+      "why": "Finnish and Russian border authorities are due to meet on Tuesday to discuss the incident, and Stubb said Finland will decide any further steps itself and together with its EU and NATO allies.",
+      "url": "https://www.spokesman.com/stories/2026/dec/28/putin-admits-russian-missile-strayed-into-finland-/",
+      "source": "The Spokesman-Review",
+      "topic": "Europe"
+    },
+    {
+      "title": "Trump says he will not sign the AI chip export bill but will let it become law on 1 January",
+      "summary": "In a social media post on Sunday, President Trump said he would not sign the Export Controls Modernization Act of 2026, calling it unnecessary and damaging to relations with China, but that he would allow it to move forward, AP reported. Because he neither signed nor vetoed the measure, which passed Congress unanimously, it becomes law on 1 January. China has protested the legislation, and chipmaker shares fell on Monday, with SK Hynix down 3.7% in Seoul.",
+      "why": "From 1 January, exported AI chips must carry location-verification technology or other safeguards against diversion, sales of Nvidia's more advanced Blackwell chips to China are banned, and Congress must be told when certain chips are approved for sale to China.",
+      "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
+      "source": "Global News / AP",
+      "topic": "Technology"
+    },
+    {
+      "title": "Israel strikes Hezbollah sites in eastern Lebanon after killing the group's top military commander near Beirut",
+      "summary": "Israel's military said it hit a missile production site and a weapons depot in the Bekaa Valley on Sunday, after a strike just south of Beirut killed Hezbollah's top military commander, whom Israel's military named as Bilal Abu Issa and Hezbollah named as Mohammad Ali Sharaf. Lebanon's civil defence said two of its personnel were wounded in a strike near Nabi Chit, and The Defense Post reported that the Beirut-area strike was Israel's first there since a US-brokered ceasefire took effect in June. Israel's military says it remains committed to the ceasefire, while Lebanese President Joseph Aoun called the strikes a dangerous escalation and a violation of Lebanon's sovereignty.",
+      "why": "Israel issued its first evacuation warning in Lebanon since early September, telling residents of two buildings in Nabi Chit and the buildings around them to move at least 300 metres away, and its military says it will keep acting against what it calls threats.",
+      "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
+      "source": "ABC News (Australia)",
+      "topic": "Middle East"
+    }
+  ]
+}
