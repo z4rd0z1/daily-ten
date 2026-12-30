@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "published": "2026-12-30T09:44:23+01:00",
+  "stories": [
+    {
+      "title": "Gaza's health ministry says the war's Palestinian death toll has reached 75,000",
+      "summary": "The health ministry in Gaza, which operates under the territory's Hamas authorities, said on Monday that 75,000 people had been killed since October 2023. It says the figure counts only deaths directly linked to Israeli military operations and leaves out deaths from cold, malnutrition, disease, severe weather and collapsing buildings. AFP said it could not verify the figures independently, and noted that the UN considers the ministry's counts reliable.",
+      "why": "The ministry says at least 1,849 Palestinians have been killed since the October 2025 truce took effect, at least 85 of them since Gadi Eisenkot's government took office in Israel on 10 December according to an AFP tally, and Gaza's civil defence agency says thousands of people are still missing under rubble.",
+      "url": "https://english.aawsat.com/arab-world/5357860-gaza-war-death-toll-reaches-75000-says-health-ministry",
+      "source": "Asharq Al-Awsat / AFP",
+      "topic": "Middle East"
+    },
+    {
+      "title": "Google says a hacker stole code from two of its Gemini 4 AI models",
+      "summary": "Google said on Tuesday that an attacker got into one of its cloud testing environments on 24 and 25 December through a vulnerability involving an employee credential, and copied code from versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models. The company has not identified the attacker, says its security teams have cut off the access, and says it found no sign that customer, user or training data were accessed or that its models were tampered with.",
+      "why": "Parent company Alphabet reported the breach to US securities regulators as a material cybersecurity incident, Google says it is working with law enforcement, and it has not said whether model weights, the trained core of the models, were among the files copied.",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "source": "CNBC",
+      "topic": "AI"
+    }
+  ]
+}
