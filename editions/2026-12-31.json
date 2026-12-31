@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "published": "2026-12-31T09:45:46+01:00",
+  "stories": [
+    {
+      "title": "Russia and Ukraine begin a 48-hour New Year truce, the second of three US-brokered holiday pauses, after a strike that cut power to more than 420,000 homes",
+      "summary": "The pause began at 11:01pm Kyiv time on Wednesday and runs until the same time on Friday, and Reuters said there were no immediate reports of violations. Hours earlier, Russia fired about 55 missiles and nearly 350 drones, according to President Zelensky, leaving more than 420,000 households without power, killing at least one person near Kyiv and trapping 223 miners in Kryvyi Rih, who were all brought up safely, AP reported. Russia's defence ministry said it hit energy and defence industry sites used by Ukraine's military.",
+      "why": "Each side released 350 prisoners of war on Wednesday as the first stage of a swap of 700 each, President Trump said he had spoken with President Putin about the exchange, and a third truce is planned around Orthodox Christmas in early January.",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+      "source": "CBS News / AP",
+      "topic": "War"
+    },
+    {
+      "title": "Fed minutes show almost all US central bank officials expect further interest rate rises",
+      "summary": "Minutes of the Federal Reserve's December meeting, released on Wednesday, show policymakers voted 12 to 0 to raise the benchmark rate by a quarter point to a range of 4 to 4.25 percent, and that almost all of them judged further increases would be appropriate. A couple saw some merit in a half-point rise, and most said progress towards the 2 percent inflation goal had stalled, citing tariffs, high energy prices and spending on AI data centres.",
+      "why": "The Fed's preferred inflation measure was 3.8 percent in the year to October, its staff expect inflation to reach about 2 percent only in 2029, and higher US rates raise borrowing costs for households, companies and governments that borrow in dollars.",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+      "source": "US Federal Reserve",
+      "topic": "Economy"
+    }
+  ]
+}
