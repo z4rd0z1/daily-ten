@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "published": "2027-01-01T09:40:11+01:00",
+  "stories": [
+    {
+      "title": "The UN enters 2027 without a permanent secretary-general as Guterres's term ends and a caretaker takes over",
+      "summary": "António Guterres's second five-year term ended on Thursday after the Security Council failed to agree on a successor, dpa reported. Catherine Pollard, a long-serving UN official from Guyana, takes over as interim secretary-general on 1 January for an initial two months, after a formal appointment by the General Assembly. In a farewell message on X, Guterres wrote that he was leaving \"with no illusions about the state of our world\".",
+      "why": "A permanent secretary-general can only be appointed on the Security Council's recommendation, where any of the five permanent members can block a candidate, and whoever is chosen will lead an organisation that dpa says has suspended aid programmes and cut thousands of jobs in a financial crisis driven mainly by US cuts and unpaid dues.",
+      "url": "https://www.yahoo.com/news/world/articles/guterres-bows-turbulent-decade-helm-191826334.html",
+      "source": "Yahoo News / dpa",
+      "topic": "World"
+    },
+    {
+      "title": "US raises tariffs on Canadian cars and car parts to 35 percent from 25 percent",
+      "summary": "President Trump signed a proclamation on Thursday raising duties on passenger cars and car parts from Canada, taking effect a week after the Commerce Department publishes a notice in the Federal Register, AP and Reuters reported. For vehicles and parts that qualify under the US-Mexico-Canada Agreement (USMCA), the tariff applies only to the value of their non-US content. The White House cited Canadian actions it says undermine the national security of the US car industry, and the rise stops short of the 50 percent rate Trump had threatened for the start of 2027.",
+      "why": "Trade between the two countries in new cars, trucks and car parts was worth nearly $80 billion in 2026 up to October, according to AP, and Prime Minister Mark Carney said the tariffs violate US obligations under USMCA and that Canada will take appropriate action if they are implemented.",
+      "url": "https://www.wymt.com/2026/12/31/trump-raises-tariffs-canadian-autos-25-35/",
+      "source": "WYMT / AP",
+      "topic": "Economy"
+    },
+    {
+      "title": "The UN peacekeeping mandate in southern Lebanon ends after 48 years",
+      "summary": "The mandate of the UN Interim Force in Lebanon (UNIFIL), first deployed in 1978, expired on Thursday with about 7,500 personnel still in the country, AFP reported. Outgoing Secretary-General António Guterres said the force had saved countless lives, and called for a full cessation of hostilities, the withdrawal of Israeli forces from all areas north of the Blue Line and the disarmament of all armed groups. Arab News reported that 346 peacekeepers have died since 1978, seven of them in the fighting since 2 March 2026.",
+      "why": "The remaining troops are due to leave within a year, some tasks such as mine clearance and liaison between the Lebanese and Israeli militaries continue until the end of 2027, and Security Council members have until 31 March to decide on any future peacekeeping presence in Lebanon, according to AFP and Arab News.",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/guterres-praises-un-force-in-lebanon-as-its-mandate-ends",
+      "source": "Free Malaysia Today / AFP",
+      "topic": "Middle East"
+    }
+  ]
+}
