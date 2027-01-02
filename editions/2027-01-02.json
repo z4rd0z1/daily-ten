@@ -1,0 +1,22 @@
+{
+  "date": "2027-01-02",
+  "published": "2027-01-02T09:38:55+01:00",
+  "stories": [
+    {
+      "title": "The US and Israel launch new strikes across Iran, including an attack aimed at the supreme leader, and Iran fires missiles at Israel",
+      "summary": "The US and Israel carried out airstrikes across Iran overnight from Friday to Saturday, which Reuters called a major escalation in the 10-month-old war. Al Jazeera, citing Axios, said the fate of Supreme Leader Mojtaba Khamenei is unknown after a bunker linked to him in Mashhad was hit, President Trump put the chance he was killed at 50-50, and Iran's Tasnim agency reported that senior official Saeed Jalili was killed with his wife and son. The US military said it dropped a GBU-43 \"Massive Ordnance Air Blast\" bomb on a Revolutionary Guards site on an island in the Strait of Hormuz, and Iran fired salvos of ballistic missiles at Israel, the Times of Israel reported.",
+      "why": "Iran's Revolutionary Guards said tankers would be barred from docking at oil terminals in the Gulf and the Gulf of Oman from 17:00 Tehran time on Saturday, and analysts quoted by Reuters expect oil to open sharply higher on Monday after Brent already rose 7.1 percent to $90.33 a barrel on Thursday.",
+      "url": "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
+      "source": "TimesLIVE / Reuters",
+      "topic": "War"
+    },
+    {
+      "title": "Virginia becomes the fifth US state to declare an emergency over cyberattacks, saying AI has increased their speed and scale",
+      "summary": "Governor Abigail Spanberger signed an executive order on Thursday after attacks over the Christmas period hit the online platforms Virginians use to apply for healthcare benefits and food assistance, Business Insider reported. Her office said artificial intelligence had increased the speed and scale of cyberattacks, citing a Cloudflare report of a 3,000 percent rise in its incident response calls since 1 December. Maryland, Missouri, Kansas and Wyoming have also referred to AI in emergency statements in recent weeks.",
+      "why": "In Canada, where the government advised people on 15 December to keep cash and supplies for at least 72 hours in case of an AI-driven cyberattack, banknotes in circulation rose by C$3.3 billion in the week to 23 December, the largest weekly rise since records began in 1980, according to figures reported by the Wall Street Journal and Bloomberg.",
+      "url": "https://www.yahoo.com/news/us/articles/another-us-state-declared-ai-135100488.html",
+      "source": "Yahoo News / Business Insider",
+      "topic": "AI"
+    }
+  ]
+}
